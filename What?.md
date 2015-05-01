@@ -1,6 +1,3 @@
-`		// Works
-		RenderingUtils.getRenderingUtils().drawString(100, 100, "CAPTAIN", Color.white);
-		// Doesn't work
-		setRenderingUtils(RenderingUtils.getRenderingUtils());
-		getRenderingUtils().drawQuad((int)getPosX(), (int)getPosY(), (int)getPosX()+(int)getSizeX(), (int)getPosY()+(int)getSizeY(), Color.cyan);
-		getRenderingUtils().drawString((int)getPosX()+(int)(getSizeX()/2), (int)getPosY()+(int)(getSizeY()/2), getButtonText(), Color.white);`
+![WHAT THE FUCK](https://drive.google.com/thumbnail?id=0BwQeymCl9smqa2dSYzVWZVd5UkU&authuser=0&v=1430447006287&sz=w1120-h788)
+
+HOW IS THAT EVEN POSSIBLE. THEY'RE BOTH ESSENTIALLY THE SAME. Java, you drunk?
