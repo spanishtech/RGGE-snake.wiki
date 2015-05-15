@@ -3,10 +3,15 @@
 ## Setting up your workspace (There are probably better ways)
 To setup this engine in eclipse please follow the following steps
 1. Download the engine
+
 2. Create a new project in Eclipse
+
 3. Copy the contents of the src folder from the game engine into your projects src folder
+
 4. Goto project settings and add the jars in the jar folder of the game engine.
+
 5. Add the natives for your target release platform from the native folder
+
 
 ## Removing the example game
 To remove the example game simply delete the package me.soxey6.game and add a new package called me.{YOUR_USERNAME_HERE}.game with two sub-packages called objects & scene.
