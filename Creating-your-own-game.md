@@ -20,7 +20,7 @@ These are:
 * Game Objects
 * Events (To be added)
 * Various managers
-### Scenes
+## Scenes
 Scenes are the basis of segmenting the code. Each scene is a separate object that contains logic specific to that scene. Think of scenes as levels or menus, each being unique to themselves and executing large amounts of the code only when it is in use. Scenes act in a similar way.
 
 Scene events will only be triggered if the Scene is focused OR if the boolean NEED_FOCUS is set to false. All code inside the scene is segmented and should be treated separate to others.
