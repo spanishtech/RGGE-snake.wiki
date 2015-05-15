@@ -20,7 +20,8 @@ These are:
 * Game Objects
 * Events (To be added)
 * Various managers
-## Scenes
+
+### Scenes
 Scenes are the basis of segmenting the code. Each scene is a separate object that contains logic specific to that scene. Think of scenes as levels or menus, each being unique to themselves and executing large amounts of the code only when it is in use. Scenes act in a similar way.
 
 Scene events will only be triggered if the Scene is focused OR if the boolean NEED_FOCUS is set to false. All code inside the scene is segmented and should be treated separate to others.
@@ -36,6 +37,6 @@ Gui is used to create GUI Elements like Text, buttons, and other objects availab
 
 gameObjects is used to access EVERY GameObject in the scene including GUI elements. As such you can manipulate them in sort them. I would suggest NOT using this to access certain objects and instead having them sorted into smaller arrays.
 
-To have code called at certain times you'll need to read up on ALL the pre-existing Event Hooks and register a listener on the appropriate event hook to receive the proper parameters and timing. To setup a hook please write the following code in the constructor
-`this.getEventManager().registerListener(new Listener(){this.{YOUR_FUNCTION_CALLBACK_NAME});`
-replacing YOUR_FUNCITON_CALLBACK_NAME with an appropriate function to accept the event.
+To have code called at certain times you'll need to read up on ALL the pre-existing Event Hooks and register a hook on the appropriate event to receive the proper timing. To setup a hook please write the following code in the constructor
+`getEventManager().reigsterHook("{HOOKNAME}",this);`
+replacing HOOKNAME with an appropriate event name to hook.
